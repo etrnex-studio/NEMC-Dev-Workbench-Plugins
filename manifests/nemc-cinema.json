@@ -1,0 +1,27 @@
+{
+  "id": "nemc-cinema",
+  "name": "NEMC Cinema",
+  "version": "0.1.0",
+  "description": "临时联调测试版：覆盖附加资源包、MCDK 窗口与 options.txt 覆盖、长任务进度、nw-media 视频预览与测试实例桥接。",
+  "author": "etrnex-studio",
+  "repository": "etrnex-studio/NEMC-Cinema",
+  "releaseTag": "v0.1.0",
+  "downloadUrl": "https://github.com/etrnex-studio/NEMC-Cinema/releases/download/v0.1.0/nemc-cinema-0.1.0.nwplugin",
+  "sha256": "549f9ffe27c0d5eed78b7405fc7735e15afbe6dd8e939ea18cce7784659a4573",
+  "iconUrl": "https://raw.githubusercontent.com/etrnex-studio/NEMC-Cinema/main/assets/icon.png",
+  "trustLevel": "community",
+  "tier": "worker",
+  "permissions": [
+    "testing:packs",
+    "testing:mcdk-bridge",
+    "testing:window-style",
+    "testing:options-txt",
+    "fs:project-read",
+    "fs:data"
+  ],
+  "tags": [
+    "cinema",
+    "testing",
+    "recording"
+  ]
+}
