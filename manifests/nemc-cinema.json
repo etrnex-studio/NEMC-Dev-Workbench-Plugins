@@ -1,27 +1,32 @@
 {
   "id": "nemc-cinema",
   "name": "NEMC Cinema",
-  "version": "0.1.0",
-  "description": "临时联调测试版：覆盖附加资源包、MCDK 窗口与 options.txt 覆盖、长任务进度、nw-media 视频预览与测试实例桥接。",
+  "version": "0.2.0",
+  "description": "面向网易我的世界基岩版开发者的电影级运镜导演与原生 GPU 无黄框录制插件：可视化时间轴、Catmull-Rom 样条、Cue 事件、慢动作/逐帧虚拟时钟与批量渲染。",
   "author": "etrnex-studio",
   "repository": "etrnex-studio/NEMC-Cinema",
-  "releaseTag": "v0.1.0",
-  "downloadUrl": "https://github.com/etrnex-studio/NEMC-Cinema/releases/download/v0.1.0/nemc-cinema-0.1.0.nwplugin",
-  "sha256": "549f9ffe27c0d5eed78b7405fc7735e15afbe6dd8e939ea18cce7784659a4573",
+  "releaseTag": "v0.2.0",
+  "downloadUrl": "https://github.com/etrnex-studio/NEMC-Cinema/releases/download/v0.2.0/nemc-cinema-0.2.0.nwplugin",
+  "sha256": "8029c0ba1327899455141ffdd893ca5c47c9c30f592c6684746ba61f6b401243",
   "iconUrl": "https://raw.githubusercontent.com/etrnex-studio/NEMC-Cinema/main/assets/icon.png",
   "trustLevel": "community",
   "tier": "worker",
   "permissions": [
     "testing:packs",
+    "testing:mcdk-dll",
     "testing:mcdk-bridge",
+    "testing:mcdk-execute",
     "testing:window-style",
     "testing:options-txt",
     "fs:project-read",
-    "fs:data"
+    "fs:data",
+    "ui:webview",
+    "mcp:tools"
   ],
   "tags": [
     "cinema",
-    "testing",
-    "recording"
+    "recording",
+    "camera",
+    "nvenc"
   ]
 }
