@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T11:59:36.198Z",
+  "generatedAt": "2026-12-22T13:05:43.955Z",
   "entries": [
     {
       "id": "nemc-cinema",
       "name": "NEMC Cinema",
-      "version": "0.2.0",
-      "description": "面向网易我的世界基岩版开发者的电影级运镜导演与原生 GPU 无黄框录制插件：可视化时间轴、Catmull-Rom 样条、Cue 事件、慢动作/逐帧虚拟时钟与批量渲染。",
+      "version": "0.4.0",
+      "description": "面向网易我的世界基岩版开发者的电影级运镜导演与原生 GPU 无黄框录制插件：可视化时间轴、Catmull-Rom 样条、FMOD Master DSP 无损直采与逐帧 NRT 1:1 音画锁步（自动回退 WASAPI 进程回环）、游戏内 3D 场景特效、离屏 HTML/JSON-UI 叠层合成、Clean Plate 双轨输出与批量渲染。",
       "author": "etrnex-studio",
       "repository": "etrnex-studio/NEMC-Cinema",
-      "releaseTag": "v0.2.0",
-      "downloadUrl": "https://github.com/etrnex-studio/NEMC-Cinema/releases/download/v0.2.0/nemc-cinema-0.2.0.nwplugin",
-      "sha256": "8029c0ba1327899455141ffdd893ca5c47c9c30f592c6684746ba61f6b401243",
+      "releaseTag": "v0.4.0",
+      "downloadUrl": "https://github.com/etrnex-studio/NEMC-Cinema/releases/download/v0.4.0/nemc-cinema-0.4.0.nwplugin",
+      "sha256": "84b3b1a64448710a4a469be2fa1f8b91ba3d503b3616306467c58652894648ae",
       "iconUrl": "https://raw.githubusercontent.com/etrnex-studio/NEMC-Cinema/main/assets/icon.png",
       "trustLevel": "community",
       "tier": "worker",
@@ -25,6 +25,7 @@
         "fs:project-read",
         "fs:data",
         "ui:webview",
+        "ui:offscreen-renderer",
         "mcp:tools"
       ],
       "tags": [
